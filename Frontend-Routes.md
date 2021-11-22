@@ -34,3 +34,4 @@ A User can:
    * Navigate back to Garage 
    
 
+#### A User can always logout through the NavBar by clicking the Profile Icon
