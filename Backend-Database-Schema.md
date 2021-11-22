@@ -1,15 +1,15 @@
 # Database Schema Relations
 
- **User** _n:m_ **Garage**
+ **User** _hasOne_ **Garage**
 
- **Garage** _n:m_ **BluePrint**
+ **Garage** _hasMany_ **BluePrint**
 
- **BluePrint** _n:m_ **Category**
+ **BluePrint** _hasMany_ **Category**
 
- **BluePrint** _n:m_ **Project**
+ **BluePrint** _hasMany_ **Project**
 
- **BluePrint** _n:m_ **BuildList**
+ **BluePrint** _hasOne_ **BuildList**
 
- **Category** _n:m_ **Spec**
+ **Category** _hasMany_ **Spec**
 
 ******[Database Schema](https://the-blue-print.s3.us-west-1.amazonaws.com/schema/theBluePrintSchema.png)******
