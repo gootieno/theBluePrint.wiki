@@ -1,1 +1,1 @@
-![schema relations](https://the-blue-print.s3.us-west-1.amazonaws.com/schema/theBluePrintSchema.png)
+****[Database Schema](https://the-blue-print.s3.us-west-1.amazonaws.com/schema/theBluePrintSchema.png)****![schema relations](https://the-blue-print.s3.us-west-1.amazonaws.com/schema/theBluePrintSchema.png)
