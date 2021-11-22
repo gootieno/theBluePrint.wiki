@@ -1,0 +1,1 @@
+![schema relations](https://the-blue-print.s3.us-west-1.amazonaws.com/schema/theBluePrintSchema.png)
