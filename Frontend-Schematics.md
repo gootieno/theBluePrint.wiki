@@ -1,6 +1,6 @@
 Welcome to the theBluePrint wiki!
 
-Made using Octopus.do. Visit through there page [here](octopus.do/bd3tg7fqqo)
+Made using Octopus.do. Visit through there page [here](https://octopus.do/bd3tg7fqqo)
 
 view quick snapshot below:
 
