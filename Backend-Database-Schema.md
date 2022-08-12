@@ -10,4 +10,4 @@
 
  **Category** _hasMany_ **Spec**
 
- **DB Schema**![db schema](https://the-blueprint.s3.us-west-1.amazonaws.com/application-media/theBluePrint-Schema.pdf)
+ **DB Schema**![db schema](https://the-blueprint.s3.us-west-1.amazonaws.com/application-media/theBluePrint.png)
