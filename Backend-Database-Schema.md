@@ -12,4 +12,4 @@
 
  **Category** _hasMany_ **Spec**
 
-![db schema](application-media/theBluePrintSchema.pdf)
+![db schema](./application-media/theBluePrintSchema.pdf)
