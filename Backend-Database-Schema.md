@@ -12,6 +12,6 @@
 
  **Category** _hasMany_ **Project**
 
- **Project** _hasMany_ **Step
+ **Project** _hasMany_ **Step**
 
  **DB Schema**![db schema](https://the-blueprint.s3.us-west-1.amazonaws.com/application-media/theBluePrint.png)
